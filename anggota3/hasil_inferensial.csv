@@ -1,0 +1,5 @@
+distribusi,uji,peran,n,statistik,df,p_value,alpha,ukuran_selisih,keterangan_ukuran,ci_bawah,ci_atas,effect_size,jenis_effect_size,keputusan,p_shapiro_selisih
+random,Paired t-test,pembanding,50,10.905,49.0,1.0507540780976091e-14,0.025,6.373,rata-rata selisih (ms),5.021,7.724,1.542,Cohen's d (berpasangan),Tolak H0,0.0076
+random,Wilcoxon,utama,50,38.0,,1.1727507853720454e-11,0.025,6.25,Hodges-Lehmann (ms),,,0.94,Rank-biserial r,Tolak H0,0.0076
+nearly_sorted,Paired t-test,utama,50,9.268,49.0,2.358458039162843e-12,0.025,4.667,rata-rata selisih (ms),3.503,5.831,1.311,Cohen's d (berpasangan),Tolak H0,0.0766
+nearly_sorted,Wilcoxon,pembanding,50,47.0,,3.863753761379485e-11,0.025,4.899,Hodges-Lehmann (ms),,,0.926,Rank-biserial r,Tolak H0,0.0766
