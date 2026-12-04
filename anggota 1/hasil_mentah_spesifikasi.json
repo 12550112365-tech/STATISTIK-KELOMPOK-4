@@ -1,0 +1,32 @@
+{
+  "waktu_run": "2026-12-02 19:41:55 +0700",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu_platform": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_logical_cores": 16,
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "python_implementation": "CPython",
+  "parameter": {
+    "n": 50000,
+    "reps": 50,
+    "out": "hasil_mentah.csv"
+  },
+  "seed_dasar": 2026,
+  "seed_data_per_repetisi": "seed_dasar + nomor repetisi (2027..2076)",
+  "persen_tukar_nearly_sorted": 0.01,
+  "library_eksternal": "tidak ada; algoritma dan pengukuran hanya memakai stdlib",
+  "laptop_manufacturer": "LENOVO",
+  "laptop_model": "83DV",
+  "bios": "NECN50WW",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "ram_gb": 16,
+  "kondisi_run": {
+    "charger_terpasang": true,
+    "baterai_persen": 77,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "catatan": "aplikasi lain ditutup, tidak menyentuh PC saat run"
+  },
+  "cpu_physical_cores": 10,
+  "gpu": "Intel(R) UHD Graphics; NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "gpu_catatan": "Tidak digunakan; semua algoritma berjalan di CPU (pure Python)",
+  "penyimpanan": "KBG60ZNT512G LS KIOXIA [SSD/NVMe]"
+}
