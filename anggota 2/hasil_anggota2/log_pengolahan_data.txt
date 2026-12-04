@@ -1,0 +1,44 @@
+=== 1. PEMERIKSAAN DATA ===
+Jumlah baris          : 300
+Kolom                 : ['rep', 'distribusi', 'algoritma', 'n', 'seed_data', 'urutan_eksekusi', 'waktu_ms', 'valid']
+Missing value         : 0
+Baris duplikat (kunci): 0
+Hasil sort tidak valid: 0
+Waktu <= 0            : 0
+Banyak data per kondisi:
+algoritma      mergesort  quicksort  timsort
+distribusi                                  
+nearly_sorted         50         50       50
+random                50         50       50
+Baris dibuang saat pembersihan: 0
+Outlier ditandai (tidak dibuang): 15
+
+=== 2. STATISTIK DESKRIPTIF (ms) ===
+   distribusi algoritma    n   mean  median    SD  varians     Q1     Q3   IQR    min    max  skewness  kurtosis  CI95_bawah  CI95_atas  jml_outlier
+nearly_sorted mergesort 50.0 58.728  58.568 2.866    8.212 56.567 59.657 3.090 54.650 70.090     1.408     3.880      57.913     59.542          1.0
+nearly_sorted quicksort 50.0 63.395  62.875 3.377   11.407 61.197 64.447 3.250 57.104 74.207     1.191     2.029      62.435     64.354          4.0
+nearly_sorted   timsort 50.0  1.059   1.017 0.230    0.053  0.964  1.088 0.124  0.799  2.475     5.018    30.423       0.993      1.124          3.0
+       random mergesort 50.0 67.951  67.403 3.216   10.345 65.555 69.301 3.746 64.113 78.484     1.607     3.087      67.037     68.865          3.0
+       random quicksort 50.0 74.323  73.506 4.272   18.251 71.975 75.449 3.474 68.458 91.139     1.936     5.374      73.109     75.537          3.0
+       random   timsort 50.0  5.589   5.520 0.359    0.129  5.275  5.821 0.546  5.196  6.683     1.086     0.692       5.487      5.691          1.0
+
+=== 3. UJI NORMALITAS (Shapiro-Wilk, alpha 0,05) ===
+   distribusi              data      W  p_value normal
+nearly_sorted         mergesort 0.9005   0.0005  tidak
+nearly_sorted         quicksort 0.9208   0.0025  tidak
+nearly_sorted           timsort 0.5115   0.0000  tidak
+       random         mergesort 0.8464   0.0000  tidak
+       random         quicksort 0.8381   0.0000  tidak
+       random           timsort 0.8821   0.0001  tidak
+nearly_sorted SELISIH (QS - MS) 0.9585   0.0766     ya
+       random SELISIH (QS - MS) 0.9337   0.0076  tidak
+Catatan: yang menentukan paired t-test adalah normalitas SELISIH, bukan tiap algoritma.
+
+Levene (kesamaan varians QS vs MS):
+  nearly_sorted  statistik=0.800  p=0.3734
+  random         statistik=0.763  p=0.3844
+
+=== 5. RINGKASAN BAGI LAPORAN ===
+Random        : mean QS 74.32 ms vs MS 67.95 ms (QS +9.4% terhadap MS)
+Nearly sorted : mean QS 63.40 ms vs MS 58.73 ms (QS +7.9% terhadap MS)
+Timsort hanya baseline (tidak diuji di H0/H1), lihat tabel_deskriptif.csv.

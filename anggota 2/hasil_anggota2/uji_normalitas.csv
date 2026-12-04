@@ -1,0 +1,9 @@
+distribusi,data,W,p_value,normal
+nearly_sorted,mergesort,0.9005,0.0005,tidak
+nearly_sorted,quicksort,0.9208,0.0025,tidak
+nearly_sorted,timsort,0.5115,0.0,tidak
+random,mergesort,0.8464,0.0,tidak
+random,quicksort,0.8381,0.0,tidak
+random,timsort,0.8821,0.0001,tidak
+nearly_sorted,SELISIH (QS - MS),0.9585,0.0766,ya
+random,SELISIH (QS - MS),0.9337,0.0076,tidak
